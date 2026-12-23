@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T23:59:05.008144",
-  "generated_date": "22 Dec 2026",
-  "generated_time": "23:58 IST",
+  "generated_at": "2026-12-23T23:52:50.009046",
+  "generated_date": "23 Dec 2026",
+  "generated_time": "23:52 IST",
   "data_source": "AMFI India direct + mfapi.in \u2014 official NAV data",
   "live_funds": 0,
   "total_funds": 0,
   "gold_threshold": 9.0,
-  "sg_ratio": 7.72,
+  "sg_ratio": 7.67,
   "gold_active": false,
   "sg_history": {
     "2003": 9.6,
@@ -32,7 +32,7 @@
     "2023": 13.2,
     "2024": 10.7,
     "2025": 6.8,
-    "2026": 7.72
+    "2026": 7.67
   },
   "nifty_annual": {
     "2008": -51.8,

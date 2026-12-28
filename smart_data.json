@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:43:57.954681",
+  "generated_at": "2026-12-28T00:04:54.665550",
   "regime": "NORMAL",
   "trigger_count": 0,
   "signals": {
@@ -14,7 +14,7 @@
       "fired": false
     },
     "sg_ratio": {
-      "value": 7.65,
+      "value": 7.55,
       "threshold": 9.0,
       "fired": false
     }
@@ -849,31 +849,31 @@
       },
       "2026": {
         "winner": "Japan",
-        "return": 23.53,
+        "return": 23.89,
         "rankings": [
           {
             "market": "Japan",
-            "return": 23.53
+            "return": 23.89
           },
           {
             "market": "UK",
-            "return": 10.61
-          },
-          {
-            "market": "USA_NASDAQ",
-            "return": 10.1
+            "return": 14.01
           },
           {
             "market": "USA_SP500",
-            "return": 9.66
+            "return": 12.37
+          },
+          {
+            "market": "USA_NASDAQ",
+            "return": 12.18
           },
           {
             "market": "Germany",
-            "return": 6.9
+            "return": 11.19
           },
           {
             "market": "France",
-            "return": 2.87
+            "return": 6.48
           }
         ]
       }
@@ -1609,31 +1609,31 @@
       },
       "2026": {
         "winner": "Taiwan",
-        "return": 36.44,
+        "return": 35.96,
         "rankings": [
           {
             "market": "Taiwan",
-            "return": 36.44
+            "return": 35.96
           },
           {
             "market": "Korea",
-            "return": 25.66
+            "return": 28.88
           },
           {
             "market": "Mexico",
-            "return": 11.65
+            "return": 14.0
           },
           {
             "market": "Brazil",
-            "return": 5.32
+            "return": 7.29
           },
           {
             "market": "SouthAfrica",
-            "return": -3.93
+            "return": -0.16
           },
           {
             "market": "HongKong",
-            "return": -11.72
+            "return": -8.33
           }
         ]
       }
@@ -1876,8 +1876,8 @@
     },
     {
       "year": 2026,
-      "port_nav": 3891.41,
-      "port_ret": 7.71,
+      "port_nav": 3873.13,
+      "port_ret": 7.21,
       "regime": "NORMAL",
       "sg_ratio": 7.6,
       "dev_winner": "Japan",
@@ -2160,7 +2160,7 @@
     "2026-09": 2855.2907,
     "2026-10": 2734.5352,
     "2026-11": 2656.3521,
-    "2026-12": 2611.8155
+    "2026-12": 2598.175
   },
   "cagr": 14.5,
   "max_dd": -18.3,
@@ -2186,7 +2186,7 @@
     "2023": 20.0,
     "2024": 8.8,
     "2025": 10.5,
-    "2026": -1.5
+    "2026": -3.2
   },
   "strategy": {
     "normal_alloc": {
